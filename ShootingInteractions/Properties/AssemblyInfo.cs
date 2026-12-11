@@ -42,9 +42,9 @@ namespace ShootingInteractions.Properites
     {
         internal const string Author = "Ika, Maintained by Unbistrackted";
         internal const string Name = "ShootingInteractions";
-        internal const string Copyright = "Copyright ©  2025";
+        internal const string Copyright = "Copyright ©  2026";
         internal const string Description = "Custom interactions when shooting with weapons!";
         internal const string Id = "unbistrackted.ShootingInteractions";
-        internal const string Version = "2.6.2";
+        internal const string Version = "2.7.0";
     }
 }

@@ -221,7 +221,7 @@ namespace ShootingInteractions
                     Timing.CallDelayed(cooldown, () =>
                     {
 #if EXILED
-                        door.ChangeLock(DoorLockType.Isolation);
+                        door?.ChangeLock(DoorLockType.Isolation);
 
                         // Unlock the door after the time indicated in the config (if greater than 0)
                         if (doorInteractionConfig.LockDuration > 0)
@@ -405,10 +405,13 @@ namespace ShootingInteractions
 
                     // Unlock the door after the time indicated in the config (if greater than 0)
                     if (elevatorInteractionConfig.LockDuration > 0)
-                        Timing.CallDelayed(elevatorInteractionConfig.LockDuration + elevator.Base._animationTime + elevator.Base._rotationTime + elevator.Base._doorOpenTime + elevator.Base._doorCloseTime, () =>
+                        Timing.CallDelayed(elevatorInteractionConfig.LockDuration + elevator.Base._teleportRelativeTime + elevator.Base._doorOpenTime + elevator.Base._doorCloseTime, () =>
                         {
                             foreach (ElevatorDoor door in list)
                             {
+                                if (!door)
+                                    continue;
+                                
                                 door.NetworkActiveLocks = 0;
                                 DoorEvents.TriggerAction(door, DoorAction.Unlocked, null);
                             }

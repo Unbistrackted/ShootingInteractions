@@ -27,19 +27,25 @@
 
 	<ItemGroup>
 		<Reference Include="Assembly-CSharp-firstpass">
-			<HintPath>$(EXILED_REFERENCES)\Assembly-CSharp-firstpass.dll</HintPath>
+			<HintPath>$(SL_NEW_REFERENCES)\Assembly-CSharp-firstpass.dll</HintPath>
 		</Reference>
 		<Reference Include="Mirror">
-			<HintPath>$(EXILED_REFERENCES)\Mirror.dll</HintPath>
+			<HintPath>$(SL_NEW_REFERENCES)\Mirror.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AudioModule">
-			<HintPath>$(EXILED_REFERENCES)\UnityEngine.AudioModule.dll</HintPath>
+			<HintPath>$(SL_NEW_REFERENCES)\UnityEngine.AudioModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>$(EXILED_REFERENCES)\UnityEngine.CoreModule.dll</HintPath>
+			<HintPath>$(SL_NEW_REFERENCES)\UnityEngine.CoreModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.PhysicsModule">
-			<HintPath>$(EXILED_REFERENCES)\UnityEngine.PhysicsModule.dll</HintPath>
+			<HintPath>$(SL_NEW_REFERENCES)\UnityEngine.PhysicsModule.dll</HintPath>
+		</Reference>
+		<Reference Include="Northwood.SCPSl">
+			<HintPath>$(SL_NEW_REFERENCES)\Northwood.SCPSL-Publicized.dll</HintPath>
+		</Reference>
+		<Reference Include="DigitalDust">
+			<HintPath>$(SL_NEW_REFERENCES)\DigitalDust.dll</HintPath>
 		</Reference>
 	</ItemGroup>
 
@@ -48,8 +54,7 @@
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(Configuration)' == 'LabAPI'">
-		<PackageReference Include="Northwood.LabAPI" Version="1.1.5" />
-		<Reference Include="Assembly-CSharp-Publicized" HintPath="$(EXILED_References)\Assembly-CSharp-Publicized.dll" Private="false" />
+		<PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.1" />
 	</ItemGroup>
 		
 
